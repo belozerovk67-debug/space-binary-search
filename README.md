@@ -1,0 +1,14 @@
+RU: Проект первого в мире интерактивного сеанса бинарного поиска (игры «Больше-Меньше») между наземной станцией и пикоспутником формата TinySan ради фиксации мирового рекорда.
+Суть идеи и Рекорд
+Цель миссии — зафиксировать уникальный мировой космический рекорд: «Первая интерактивная игровая сессия по алгоритму бинарного поиска между человеком на Земле и автономным пикоспутником на орбите».Спутник формата TinySan (5×5×5 см) при выходе на орбиту генерирует случайное число от 1 до 50. Во время короткого 5-10 минутного пролета над наземной станцией, оператор на Земле пытается угадать число с помощью оптимального математического алгоритма. Спутник принимает гипотезы по радиоканалу и мгновенно отвечает: БОЛЬШЕ, МЕНЬШЕ или УГАДАЛ.🔋 Научная и инженерная ценность
+Проект доказывает, что сверхмалые аппараты без дорогих солнечных панелей могут эффективно решать логические задачи на орбите.
+Экономия энергии: Использование алгоритма бинарного поиска позволяет гарантированно найти число за минимальное количество шагов
+Это экономит заряд батареи TinySan, исключая долгое вещание.Исследование энтропии (ГПСЧ): Тестирование того, как космическая радиация влияет на аппаратные генераторы случайных чисел (RNG) в кремниевых чипах.
+DTN-протоколы: Демонстрация работы сетей, устойчивых к разрывам связи, что критически важно для будущих миссий на Луну и Марс.
+EN: A project for the world's first interactive binary search session (the "Higher-Lower" game) between a ground station and a TinySan format picosatellite to establish a world record.
+The Concept and the Record
+The goal of this mission is to establish a unique world space record: "The first interactive binary search game session between a human on Earth and an autonomous picosatellite in orbit."Upon entering orbit, the TinySan picosatellite (5×5×5 cm) generates a random number from 1 to 50. During a short 5-10 minute pass over the ground station, the operator on Earth attempts to guess the number using an optimal mathematical algorithm. The satellite receives guesses via radio link and instantly responds: MORE, LESS, or WIN.🔋 Scientific and Engineering Value
+The project proves that ultra-small spacecraft without expensive solar panels can efficiently handle logical tasks in orbit.Energy Efficiency: The binary search algorithm guarantees finding the number in a minimum number of steps
+This drastically saves TinySan's battery by avoiding prolonged radio transmission.
+Entropy Research (RNG): Testing how space radiation affects hardware random number generators (RNG) in silicon chips.
+DTN Protocols: Demonstrating Disruption-Tolerant Networking operations, which are critical for future Lunar and Martian missions.
